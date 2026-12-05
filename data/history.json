@@ -58,10 +58,10 @@
           "timed": 3
         },
         "2026-12-05": {
-          "checks": 2,
+          "checks": 3,
           "failures": 0,
-          "ms": 1732,
-          "timed": 2
+          "ms": 2455,
+          "timed": 3
         }
       }
     },
@@ -122,10 +122,10 @@
           "timed": 3
         },
         "2026-12-05": {
-          "checks": 2,
+          "checks": 3,
           "failures": 0,
-          "ms": 1809,
-          "timed": 2
+          "ms": 2428,
+          "timed": 3
         }
       }
     },
@@ -186,10 +186,10 @@
           "timed": 3
         },
         "2026-12-05": {
-          "checks": 2,
+          "checks": 3,
           "failures": 0,
-          "ms": 1664,
-          "timed": 2
+          "ms": 2855,
+          "timed": 3
         }
       }
     },
@@ -250,35 +250,35 @@
           "timed": 3
         },
         "2026-12-05": {
-          "checks": 2,
+          "checks": 3,
           "failures": 0,
-          "ms": 1565,
-          "timed": 2
+          "ms": 2388,
+          "timed": 3
         }
       }
     }
   },
   "latest": {
-    "checkedAt": "2026-12-05T13:42:57.923Z",
+    "checkedAt": "2026-12-05T21:33:29.025Z",
     "components": {
       "api": {
         "ok": true,
-        "ms": 763,
+        "ms": 723,
         "detail": "ok"
       },
       "dashboard": {
         "ok": true,
-        "ms": 1030,
+        "ms": 619,
         "detail": "ok"
       },
       "docs": {
         "ok": true,
-        "ms": 804,
+        "ms": 1191,
         "detail": "ok"
       },
       "web": {
         "ok": true,
-        "ms": 648,
+        "ms": 823,
         "detail": "ok"
       }
     }
