@@ -74,6 +74,12 @@
           "failures": 0,
           "ms": 3250,
           "timed": 3
+        },
+        "2026-12-08": {
+          "checks": 1,
+          "failures": 0,
+          "ms": 929,
+          "timed": 1
         }
       }
     },
@@ -150,6 +156,12 @@
           "failures": 0,
           "ms": 3864,
           "timed": 3
+        },
+        "2026-12-08": {
+          "checks": 1,
+          "failures": 0,
+          "ms": 786,
+          "timed": 1
         }
       }
     },
@@ -226,6 +238,12 @@
           "failures": 0,
           "ms": 3344,
           "timed": 3
+        },
+        "2026-12-08": {
+          "checks": 1,
+          "failures": 0,
+          "ms": 1141,
+          "timed": 1
         }
       }
     },
@@ -302,31 +320,37 @@
           "failures": 0,
           "ms": 2430,
           "timed": 3
+        },
+        "2026-12-08": {
+          "checks": 1,
+          "failures": 0,
+          "ms": 901,
+          "timed": 1
         }
       }
     }
   },
   "latest": {
-    "checkedAt": "2026-12-07T23:28:19.864Z",
+    "checkedAt": "2026-12-08T08:30:54.727Z",
     "components": {
       "api": {
         "ok": true,
-        "ms": 985,
+        "ms": 929,
         "detail": "ok"
       },
       "dashboard": {
         "ok": true,
-        "ms": 2500,
+        "ms": 786,
         "detail": "ok"
       },
       "docs": {
         "ok": true,
-        "ms": 1493,
+        "ms": 1141,
         "detail": "ok"
       },
       "web": {
         "ok": true,
-        "ms": 1162,
+        "ms": 901,
         "detail": "ok"
       }
     }
