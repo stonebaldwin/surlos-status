@@ -80,6 +80,12 @@
           "failures": 0,
           "ms": 2004,
           "timed": 2
+        },
+        "2026-12-09": {
+          "checks": 1,
+          "failures": 0,
+          "ms": 972,
+          "timed": 1
         }
       }
     },
@@ -162,6 +168,12 @@
           "failures": 0,
           "ms": 1771,
           "timed": 2
+        },
+        "2026-12-09": {
+          "checks": 1,
+          "failures": 1,
+          "ms": 0,
+          "timed": 0
         }
       }
     },
@@ -244,6 +256,12 @@
           "failures": 0,
           "ms": 2267,
           "timed": 2
+        },
+        "2026-12-09": {
+          "checks": 1,
+          "failures": 1,
+          "ms": 0,
+          "timed": 0
         }
       }
     },
@@ -326,32 +344,38 @@
           "failures": 0,
           "ms": 1712,
           "timed": 2
+        },
+        "2026-12-09": {
+          "checks": 1,
+          "failures": 1,
+          "ms": 0,
+          "timed": 0
         }
       }
     }
   },
   "latest": {
-    "checkedAt": "2026-12-08T20:48:42.385Z",
+    "checkedAt": "2026-12-09T05:11:08.714Z",
     "components": {
       "api": {
         "ok": true,
-        "ms": 1075,
+        "ms": 972,
         "detail": "ok"
       },
       "dashboard": {
-        "ok": true,
-        "ms": 985,
-        "detail": "ok"
+        "ok": false,
+        "ms": null,
+        "detail": "https://app.surlos.com/unlock answered 302, expected 200"
       },
       "docs": {
-        "ok": true,
-        "ms": 1126,
-        "detail": "ok"
+        "ok": false,
+        "ms": null,
+        "detail": "https://docs.surlos.com/unlock answered 302, expected 200"
       },
       "web": {
-        "ok": true,
-        "ms": 811,
-        "detail": "ok"
+        "ok": false,
+        "ms": null,
+        "detail": "https://surlos.com/unlock answered 302, expected 200"
       }
     }
   }
