@@ -146,6 +146,12 @@
           "failures": 0,
           "ms": 5406,
           "timed": 6
+        },
+        "2026-12-20": {
+          "checks": 1,
+          "failures": 0,
+          "ms": 749,
+          "timed": 1
         }
       }
     },
@@ -292,6 +298,12 @@
         "2026-12-19": {
           "checks": 6,
           "failures": 6,
+          "ms": 0,
+          "timed": 0
+        },
+        "2026-12-20": {
+          "checks": 1,
+          "failures": 1,
           "ms": 0,
           "timed": 0
         }
@@ -442,6 +454,12 @@
           "failures": 6,
           "ms": 0,
           "timed": 0
+        },
+        "2026-12-20": {
+          "checks": 1,
+          "failures": 1,
+          "ms": 0,
+          "timed": 0
         }
       }
     },
@@ -590,16 +608,22 @@
           "failures": 6,
           "ms": 0,
           "timed": 0
+        },
+        "2026-12-20": {
+          "checks": 1,
+          "failures": 1,
+          "ms": 0,
+          "timed": 0
         }
       }
     }
   },
   "latest": {
-    "checkedAt": "2026-12-19T23:25:13.803Z",
+    "checkedAt": "2026-12-20T02:10:19.006Z",
     "components": {
       "api": {
         "ok": true,
-        "ms": 995,
+        "ms": 749,
         "detail": "ok"
       },
       "dashboard": {
