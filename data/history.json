@@ -166,10 +166,10 @@
           "timed": 4
         },
         "2026-12-23": {
-          "checks": 3,
+          "checks": 4,
           "failures": 0,
-          "ms": 4090,
-          "timed": 3
+          "ms": 5089,
+          "timed": 4
         }
       }
     },
@@ -338,8 +338,8 @@
           "timed": 0
         },
         "2026-12-23": {
-          "checks": 3,
-          "failures": 3,
+          "checks": 4,
+          "failures": 4,
           "ms": 0,
           "timed": 0
         }
@@ -510,8 +510,8 @@
           "timed": 0
         },
         "2026-12-23": {
-          "checks": 3,
-          "failures": 3,
+          "checks": 4,
+          "failures": 4,
           "ms": 0,
           "timed": 0
         }
@@ -682,8 +682,8 @@
           "timed": 0
         },
         "2026-12-23": {
-          "checks": 3,
-          "failures": 3,
+          "checks": 4,
+          "failures": 4,
           "ms": 0,
           "timed": 0
         }
@@ -691,11 +691,11 @@
     }
   },
   "latest": {
-    "checkedAt": "2026-12-23T17:32:11.725Z",
+    "checkedAt": "2026-12-23T22:08:28.077Z",
     "components": {
       "api": {
         "ok": true,
-        "ms": 973,
+        "ms": 999,
         "detail": "ok"
       },
       "dashboard": {
